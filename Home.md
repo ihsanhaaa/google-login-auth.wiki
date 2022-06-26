@@ -6,7 +6,7 @@
 
 - tambah dimodel user, lihat file [disini](https://github.com/ihsanhaaa/google-login-auth/wiki/model-user)
 
-- `php artisan make:seeder AdminUserSeeder`, kemudian tambahkan coding [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/AdminUserSeeder)
+- `php artisan make:seeder AdminUserSeeder`, kemudian tambahkan coding [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/AdminUserSeeder.php)
 
 - kemudian tambahkan coding [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/DatabaseSeeder.php) di file **DatabaseSeeder.php**
 
