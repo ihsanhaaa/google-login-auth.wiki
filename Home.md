@@ -1,3 +1,5 @@
+# Setting Project
+
 - `composer create-project laravel/laravel nama-project 8.6`
 
 - setting database
@@ -12,6 +14,16 @@
 
 - `php artisan migrate:fresh --seed`
 
-- tambahkan code [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/.env) pada baris paling bawah di file .env
+- tambahkan code [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/.env) pada baris paling bawah di file **.env**
+
+- kemudian di copy juga di file **.env.example**, tapi semua isiannya di kosongkan
+
+# Install Breeze
+
+- `composer require laravel/breeze --dev`
+
+- `php artisan breeze:install`
+
+- setelah itu maka akan banyak muncul file baru, selanjutnya kita ubah isi dalam file \resources\views\layouts\app.blade.php menjadi sebagai [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/app.blade.php)
 
 
