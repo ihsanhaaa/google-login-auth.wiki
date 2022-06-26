@@ -34,3 +34,5 @@
 
 - `php artisan make:controller UserController`, kemudian tambahkan code [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/UserController.php)
 
+- buat file dengan nama **login.blade.php** dan buat folder baru dengan nama **login** pada folder **auth**, atau di /login-google-auth\resources\views\auth\user\login.blade.php
+
