@@ -24,6 +24,13 @@
 
 - `php artisan breeze:install`
 
+- `npm install && npm run dev`
+
+- `php artisan migrate`
+
 - setelah itu maka akan banyak muncul file baru, selanjutnya kita ubah isi dalam file \resources\views\layouts\app.blade.php menjadi sebagai [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/app.blade.php)
 
+- selanjutnya modif file auth.php di login-google-auth\routes\auth.php, tambahkan code [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/auth.php)
+
+- `php artisan make:controller UserController`, kemudian tambahkan code [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/UserController.php)
 
