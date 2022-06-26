@@ -12,4 +12,6 @@
 
 - `php artisan migrate:fresh --seed`
 
+- tambahkan code [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/.env) pada baris paling bawah di file .env
+
 
