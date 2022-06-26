@@ -36,3 +36,11 @@
 
 - buat file dengan nama **login.blade.php** dan buat folder baru dengan nama **login** pada folder **auth**, atau di /login-google-auth\resources\views\auth\user\login.blade.php
 
+# Install Socialite
+
+- `composer require laravel/socialite`
+
+- konfigurasi file login-google-auth\config\services.php, sebagai [berikut](https://github.com/ihsanhaaa/google-login-auth/wiki/services.php)
+
+- 
+
